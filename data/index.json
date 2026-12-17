@@ -42973,6 +42973,23 @@
           "read_on": "2026-12-02"
         }
       ]
+    },
+    {
+      "vendor": "TestMu Embody",
+      "category": "AI / ML",
+      "description": "Agent sandbox from TestMu AI (formerly LambdaTest): AI agents lease a macOS VM with Xcode, an iOS Simulator, a Linux desktop, an Android emulator, a real Android phone or a real iPhone over one hosted MCP server, billed in credits for each minute a machine is held. Free plan: $0 with 500 credits once and no card, 1 parallel session, sessions up to 30 minutes, a set list of 20 real devices. Starter is $9 a month ($7 billed annually) with 1,000 credits a month.",
+      "tier": "Free Credits",
+      "url": "https://www.testmuai.com/embody/",
+      "tags": [
+        "ai",
+        "agents",
+        "sandboxes",
+        "mcp",
+        "real-devices",
+        "mobile",
+        "free tier"
+      ],
+      "verifiedDate": "2026-12-17"
     }
   ],
   "changes": []
